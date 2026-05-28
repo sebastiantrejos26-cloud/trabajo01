@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel Enfermero</title>
+    <link rel="stylesheet" href="style6.css">
+</head>
+<body>
+    <div class="arriba">
+        <h1>Panel del Citas</h1>
+        <button class="cerrar" onclick="cerrarSesion()">Cerrar Sesion</button>
+    </div>
+
+    <div class="principal">
+        <div class="encabezado">
+            <h2>Bienvenido, Enfermero</h2>
+            <p>Aqui puede visualizar y gestionar todas las citas agendadas</p>
+        </div>
+
+        <div class="estadisticas">
+            <div class="tarjeta">
+                <h3 id="total">0</h3>
+                <p>Citas Totales</p>
+            </div>
+            <div class="tarjeta">
+                <h3 id="hoy">0</h3>
+                <p>Citas Hoy</p>
+            </div>
+            <div class="tarjeta">
+                <h3 id="pendientes">0</h3>
+                <p>Citas Pendientes</p>
+            </div>
+        </div>
+
+        <div class="tabla">
+            <h2>Listado de Citas Agendadas</h2>
+            <div id="citas"></div>
+        </div>
+    </div>
+
+    <div class="tabla">
+        <h2>Compras de Productos</h2>
+        <div id="compras"></div>
+    </div>
+
+    <script src="logica7.js"></script>
+</body>
+</html>

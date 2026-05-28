@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Producto</title>
+    <link rel="stylesheet" href="style7.css">
+    
+</head>
+<body>
+
+    <div class="encabezado">
+        <div class="container">
+            <div class="encabezado-obj">Emergencias: 0106136241</div>
+            <div class="encabezado-obj">Ubicacion: Popayan, Colombia</div>
+            <div class="encabezado-obj">Lun - Vie: 8:00 am - 7:00 pm</div>
+            <div class="links">
+                <a href="">f</a>
+                <a href="">in</a>
+                <a href="">📷</a>
+            </div>
+        </div>
+    </div>
+
+    <header class="encabezado2">
+        <div class="container2">
+            <div class="logo">
+                <img src="imagenes/Captura de pantalla 2025-10-14 191926-pica.png" alt="">
+                <h1>Curamos Heridas</h1>
+            </div>
+            <nav class="menu">
+                <a href="">Inicio</a>
+                <a href="">Nosotros</a>
+                <a href="tienda.html">Servicios</a>
+                <a href="">Testimonios</a>
+                <a href="">Contacto</a>
+            </nav>
+            <div class="acciones">
+                <a href="doctor.html" class="inicio">Ingresar</a>
+                <button class="agencitas" onclick="pagina()">Agendar Cita</button>
+            </div>
+        </div>
+    </header>
+
+    <div class="contenedor-producto">
+        <a href="tienda.html" class="boton-volver">Volver a la Tienda</a>
+
+        <div class="seccion-producto">
+            <div class="zona-imagen">
+                <div class="imagen-principal" id="imagen-producto"></div>
+            </div>
+
+            <div class="zona-info">
+                <h1 id="nombre-producto"></h1>
+                <div class="rating" id="rating-producto"></div>
+                <div class="etiqueta" id="categoria-producto"></div>
+                <div class="precio-grande" id="precio-producto"></div>
+                <p class="descripcion-completa" id="descripcion-producto"></p>
+
+                <div class="cantidad-selector">
+                    <label for="cantidad">Cantidad:</label>
+                    <input type="number" id="cantidad" value="1" min="1" max="99">
+                </div>
+
+                <div class="botones-accion">
+                    <button class="boton-comprar" onclick="comprarAhora()">Comprar Ahora</button>
+                    <button class="boton-carrito" onclick="agregarCarrito()">Agregar al Carrito</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="caracteristicas">
+            <h2>Caracteristicas del Producto</h2>
+            <div class="lista-caracteristicas" id="lista-caracteristicas"></div>
+        </div>
+    </div>
+
+    <footer class="piedepagina">
+        <div class="pieconte">
+            <div class="piecolumna">
+                <div class="pielogo">
+                    <img src="imagenes/Captura de pantalla 2025-10-14 191926-pica.png" alt="Logo">
+                    <h2>Curamos Heridas</h2>
+                </div>
+                <p style="color: #b0bec5; line-height: 1.6;">Comprometidos con tu salud y bienestar. Brindamos atencion especializada en el tratamiento de heridas.</p>
+            </div>
+            <div class="piecolumna">
+                <h3>Cuenta</h3>
+                <ul>
+                    <li><a href="#">Acceso</a></li>
+                    <li><a href="#">Registrarse</a></li>
+                    <li><a href="#">Portal Pacientes</a></li>
+                </ul>
+            </div>
+            <div class="piecolumna">
+                <h3>Soporte</h3>
+                <ul>
+                    <li><a href="#">Preguntas Frecuentes</a></li>
+                    <li><a href="#">Guias de Cuidado</a></li>
+                    <li><a href="mailto:soporte@curamosheridas.com">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="piecolumna">
+                <h3>Legal</h3>
+                <ul>
+                    <li><a href="#">Terminos y Condiciones</a></li>
+                    <li><a href="#">Politica de Privacidad</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+<script src="logica6.js"></script>
+</body>
+</html>

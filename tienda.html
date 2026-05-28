@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tiendaa</title>
+    <link rel="stylesheet" href="style4.css">
+</head>
+
+<body>
+
+    
+    <div class="encabezado">
+        <h1>Tienda Curamos Heridas</h1>
+        <p>Productos especializados para el cuidado y curacion de heridas</p>
+        <a href="index.html" class="boton-volver">Volver al Inicio</a>
+    </div>
+
+    <div class="categorias">
+        <div class="categoria activa" onclick="filtrarCategoria('todos')">Todos</div>
+        <div class="categoria" onclick="filtrarCategoria('apositos')">Apositos</div>
+        <div class="categoria" onclick="filtrarCategoria('antisepticos')">Antisepticos</div>
+        <div class="categoria" onclick="filtrarCategoria('vendajes')">Vendajes</div>
+        <div class="categoria" onclick="filtrarCategoria('cremas')">Cremas</div>
+    </div>
+
+    <div class="contenedor-productos" id="contenedor-productos"></div>
+<script src="logica2.js"></script>
+</body>
+</html>

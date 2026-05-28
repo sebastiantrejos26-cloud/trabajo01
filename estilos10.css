@@ -1,0 +1,617 @@
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f8f9fa;
+      color: #333;
+    }
+
+    .encabezado {
+      background: #1a237e;
+      color: white;
+      padding: 10px 0;
+      font-size: 13px;
+    }
+
+    .encabezado .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .encabezado1 {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .links {
+      display: flex;
+      gap: 10px;
+    }
+
+    .links a {
+      width: 28px;
+      height: 28px;
+      background: rgba(255,255,255,0.1);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-decoration: none;
+      transition: all 0.3s;
+    }
+
+    .links a:hover {
+      background: #26c6da;
+      transform: translateY(-2px);
+    }
+
+    .encabezado2 {
+      background: white;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .encabezado2 .container2 {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 15px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo img {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .logo h1 {
+      font-size: 22px;
+      color: #1e88e5;
+      font-weight: 600;
+    }
+
+    .menu {
+      display: flex;
+      gap: 35px;
+    }
+
+    .menu a {
+      text-decoration: none;
+      color: #333;
+      font-size: 15px;
+      font-weight: 500;
+      position: relative;
+      transition: color 0.3s;
+    }
+
+    .menu a:hover {
+      color: #1e88e5;
+    }
+
+    .menu a::after {
+      content: "";
+      position: absolute;
+      width: 0;
+      height: 2px;
+      bottom: -5px;
+      left: 50%;
+      background: #26c6da;
+      transform: translateX(-50%);
+      transition: width 0.3s;
+    }
+
+    .menu a:hover::after {
+      width: 100%;
+    }
+
+    .acciones {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .inicio {
+      color: #1e88e5;
+      text-decoration: none;
+      font-weight: 500;
+      padding: 8px 16px;
+      border-radius: 6px;
+      transition: all 0.3s;
+    }
+
+    .inicio:hover {
+      background: #e3f2fd;
+    }
+
+    .agencitas {
+      background: linear-gradient(135deg, #26c6da 0%, #00acc1 100%);
+      color: white;
+      border: none;
+      padding: 10px 24px;
+      border-radius: 25px;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: 600;
+      box-shadow: 0 4px 15px rgba(38, 198, 218, 0.3);
+      transition: all 0.3s;
+    }
+
+    .agencitas:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(38, 198, 218, 0.4);
+    }
+
+    /* HERO TESTIMONIOS */
+    .hero-testimonios {
+      background: linear-gradient(135deg, #1e88e5 0%, #1565c0 100%);
+      color: white;
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    .hero-testimonios h2 {
+      font-size: 48px;
+      margin-bottom: 20px;
+      font-weight: 700;
+    }
+
+    .hero-testimonios p {
+      font-size: 18px;
+      line-height: 1.6;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    /* CONTENEDOR */
+    .contenedor-testimonios {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* FORMULARIO TESTIMONIO */
+    .formulario-testimonio {
+      background: white;
+      padding: 40px;
+      border-radius: 15px;
+      margin: 80px auto;
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    .formulario-testimonio h2 {
+      color: #1e88e5;
+      margin-bottom: 30px;
+      font-size: 28px;
+      font-weight: 700;
+    }
+
+    .campo {
+      margin-bottom: 25px;
+    }
+
+    .campo label {
+      display: block;
+      color: #1e88e5;
+      font-weight: 600;
+      margin-bottom: 10px;
+      font-size: 15px;
+    }
+
+    .campo textarea {
+      width: 100%;
+      padding: 12px 15px;
+      border: 2px solid #e3f2fd;
+      border-radius: 8px;
+      font-size: 15px;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      resize: vertical;
+      min-height: 120px;
+      transition: all 0.3s;
+    }
+
+    .campo textarea:focus {
+      outline: none;
+      border-color: #1e88e5;
+      box-shadow: 0 0 0 3px rgba(30, 136, 229, 0.1);
+    }
+
+    .rating-input {
+      display: flex;
+      gap: 15px;
+      font-size: 2.5rem;
+    }
+
+    .rating-input span {
+      cursor: pointer;
+      color: #ddd;
+      transition: all 0.3s;
+    }
+
+    .rating-input span:hover,
+    .rating-input span.active {
+      color: #26c6da;
+      transform: scale(1.2);
+    }
+
+    .boton-enviar {
+      width: 100%;
+      padding: 15px;
+      background: linear-gradient(135deg, #26c6da 0%, #00acc1 100%);
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 4px 15px rgba(38, 198, 218, 0.3);
+      transition: all 0.3s;
+    }
+
+    .boton-enviar:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(38, 198, 218, 0.4);
+    }
+
+    /* LISTA TESTIMONIOS */
+    .seccion-testimonios {
+      padding: 60px 20px;
+      background: white;
+    }
+
+    .seccion-titulo {
+      text-align: center;
+      font-size: 40px;
+      color: #1e88e5;
+      margin-bottom: 60px;
+      font-weight: 700;
+    }
+
+    .lista-testimonios {
+      display: grid;
+      gap: 30px;
+      margin-bottom: 60px;
+    }
+
+    .testimonio-card {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      border: 2px solid #e3f2fd;
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+      transition: all 0.3s;
+    }
+
+    .testimonio-card:hover {
+      border-color: #1e88e5;
+      transform: translateY(-5px);
+      box-shadow: 0 15px 40px rgba(30, 136, 229, 0.15);
+    }
+
+    .testimonio-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+      padding-bottom: 20px;
+      border-bottom: 2px solid #e3f2fd;
+    }
+
+    .testimonio-autor {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .avatar {
+      width: 60px;
+      height: 60px;
+      background: linear-gradient(135deg, #1e88e5 0%, #00acc1 100%);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 24px;
+      font-weight: bold;
+      box-shadow: 0 4px 15px rgba(30, 136, 229, 0.3);
+    }
+
+    .autor-info h3 {
+      color: #1e88e5;
+      font-size: 18px;
+      margin-bottom: 5px;
+    }
+
+    .autor-info p {
+      color: #999;
+      font-size: 14px;
+    }
+
+    .rating {
+      display: flex;
+      gap: 5px;
+      font-size: 20px;
+      color: #26c6da;
+    }
+
+    .testimonio-contenido {
+      color: #555;
+      line-height: 1.8;
+      margin-bottom: 20px;
+      font-size: 16px;
+    }
+
+    .testimonio-acciones {
+      display: flex;
+      gap: 15px;
+      padding-top: 15px;
+      border-top: 1px solid #e3f2fd;
+    }
+
+    .boton-accion {
+      padding: 10px 20px;
+      border: 2px solid #1e88e5;
+      background: white;
+      color: #1e88e5;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: 600;
+      transition: all 0.3s;
+    }
+
+    .boton-accion:hover {
+      background: #1e88e5;
+      color: white;
+    }
+
+    .respuestas {
+      margin-top: 25px;
+      padding-left: 30px;
+      border-left: 3px solid #26c6da;
+    }
+
+    .respuesta {
+      background: #f9fafb;
+      padding: 15px;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    .respuesta-header {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 10px;
+    }
+
+    .respuesta-autor {
+      font-weight: 600;
+      color: #1e88e5;
+    }
+
+    .respuesta-fecha {
+      color: #999;
+      font-size: 13px;
+    }
+
+    .respuesta-contenido {
+      color: #555;
+      line-height: 1.6;
+    }
+
+    .formulario-respuesta {
+      margin-top: 20px;
+      padding-left: 30px;
+      display: none;
+    }
+
+    .formulario-respuesta textarea {
+      width: 100%;
+      padding: 10px;
+      border: 2px solid #e3f2fd;
+      border-radius: 8px;
+      margin-bottom: 10px;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      transition: all 0.3s;
+    }
+
+    .formulario-respuesta textarea:focus {
+      outline: none;
+      border-color: #1e88e5;
+    }
+
+    .sin-testimonios {
+      background: white;
+      padding: 60px 40px;
+      border-radius: 15px;
+      text-align: center;
+      color: #999;
+      border: 2px dashed #e3f2fd;
+    }
+
+    .sin-testimonios h3 {
+      color: #1e88e5;
+      font-size: 24px;
+      margin-bottom: 10px;
+    }
+
+    /* FOOTER */
+    .piedepagina {
+      background: #1a237e;
+      color: white;
+      padding: 60px 20px 20px;
+    }
+
+    .pieconte {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 40px;
+      margin-bottom: 40px;
+    }
+
+    .piecolumna h3 {
+      color: #26c6da;
+      margin-bottom: 20px;
+      font-size: 18px;
+    }
+
+    .piecolumna ul {
+      list-style: none;
+    }
+
+    .piecolumna ul li {
+      margin-bottom: 12px;
+    }
+
+    .piecolumna ul li a {
+      color: #b0bec5;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    .piecolumna ul li a:hover {
+      color: #26c6da;
+    }
+
+    .pielogo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .pielogo h2 {
+      font-size: 18px;
+    }
+
+    /* MEDIA QUERIES */
+    @media (max-width: 900px) {
+      .testimonio-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+      }
+
+      .pieconte {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 700px) {
+      .container2 {
+        display: flex;
+        flex-direction: column;
+        row-gap: 15px;
+      }
+
+      .menu {
+        display: none;
+      }
+
+      .acciones {
+        flex-direction: column;
+        width: 100%;
+      }
+
+      .hero-testimonios {
+        padding: 50px 20px;
+      }
+
+      .hero-testimonios h2 {
+        font-size: 28px;
+      }
+
+      .formulario-testimonio {
+        padding: 25px;
+        margin: 50px auto;
+      }
+
+      .formulario-testimonio h2 {
+        font-size: 24px;
+      }
+
+      .rating-input {
+        font-size: 2rem;
+        gap: 10px;
+      }
+
+      .seccion-testimonios {
+        padding: 40px 20px;
+      }
+
+      .seccion-titulo {
+        font-size: 28px;
+      }
+
+      .testimonio-card {
+        padding: 20px;
+      }
+
+      .avatar {
+        width: 50px;
+        height: 50px;
+        font-size: 20px;
+      }
+
+      .pieconte {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+
+      .encabezado {
+        font-size: 11px;
+      }
+
+      .encabezado .container {
+        flex-direction: column;
+        gap: 10px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero-testimonios h2 {
+        font-size: 24px;
+      }
+
+      .formulario-testimonio {
+        padding: 20px;
+      }
+
+      .campo textarea {
+        min-height: 100px;
+      }
+
+      .testimonio-acciones {
+        flex-direction: column;
+      }
+
+      .boton-accion {
+        width: 100%;
+      }
+    }

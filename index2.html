@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario con Ubicación</title>
+    <link rel="stylesheet" href="estilos.css">
+
+</head>
+<body>
+    <div class="circulo cirulo1"></div>
+    <div class="circulo circulo2"></div>
+    <div class="circulo circulo3"></div>
+
+    <div class="padre">
+        <div class="panel">
+            <div class="texto1">
+                <h1>BIENVENIDO</h1>
+                <h2>Registro de Curamos Heridas</h2>
+                <p>Complete el formulario con sus datos personales. El sistema capturará automáticamente su ubicación  cuando presione el botón de guardar</p>
+            </div>
+        </div>
+
+        <div class="regirtro">
+            <div class="encabezado">
+                <h3>Registro</h3>
+                <p>Ingrese sus datos para continuar con el registro</p>
+            </div>
+
+            <div class="formulario">
+                <label for="nombre">Nombre Completo</label>
+                <div class="interior">
+                    
+                    <input id="nombre" type="text" placeholder="Ingrese su nombre completo" required>
+                </div>
+            </div>
+
+            <div class="formulario">
+                <label for="telefono">Teléfono (10 dígitos)</label>
+                <div class="interior">
+                    
+                    <input id="telefono" type="number" placeholder="3001234567" maxlength="10" required>
+                </div>
+            </div>
+
+            <div class="formulario">
+                <label for="correo">Correo Electrónico</label>
+                <div class="interior">
+                  
+                    <input id="correo" type="email" placeholder="correo@ejemplo.com" required>
+                </div>
+            </div>
+
+            <div class="formulario">
+                <label for="iden">Número de Identificación</label>
+                <div class="interior">
+                    <input id="iden" type="number" placeholder="1234567890" required>
+                </div>
+            </div>
+
+
+            <button id="guardar" onclick="guardar()">Guardar y Obtener Ubicación</button>
+
+            <button class="alt-button" onclick="limpiarFormulario()">Limpiar Formulario</button>
+
+            <div id="resultado"></div>
+            <div id="mapa" style="display: none;"></div>
+        </div>
+    </div>
+    <script src="logica.js"></script>
+
+</body>
+</html>

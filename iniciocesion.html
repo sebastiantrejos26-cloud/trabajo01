@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio de Sesión</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <div class="circulo cirulo1"></div>
+    <div class="circulo circulo2"></div>
+    <div class="circulo circulo3"></div>
+
+    <div class="padre">
+        <div class="panel">
+            <div class="texto1">
+                <h1>BIENVENIDO</h1>
+                <h2>Inicio de Sesión</h2>
+            </div>
+        </div>
+
+        <div class="regirtro">
+            <div class="encabezado">
+                <h3>Inicio</h3>
+                <p>Ingrese sus datos para continuar</p>
+            </div>
+
+            <div class="formulario">
+                <label for="correo1">Correo Electrónico</label>
+                <div class="interior">
+                    <input id="correo1" type="email" placeholder="correo@ejemplo.com" required>
+                </div>
+            </div>
+
+            <div class="formulario">
+                <label for="iden1">Número de Identificación</label>
+                <div class="interior">
+                    <input id="iden1" type="number" placeholder="1234567890" required>
+                </div>
+            </div>
+
+            <button id="guardar" onclick="verificar()">Iniciar Sesión</button>
+            <button class="alt-button" onclick="regresar()">Registrar</button>
+
+            <div id="resultado"></div>
+            <div id="mapa" style="display: none;"></div>
+        </div>
+    </div>
+    <script src="inicio.js"></script>
+</body>
+</html>

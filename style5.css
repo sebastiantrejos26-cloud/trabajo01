@@ -1,0 +1,107 @@
+ * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #2448eb 0%, #3ea2db 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .contenedor-login {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            max-width: 400px;
+            width: 100%;
+        }
+
+        .titulo-login {
+            text-align: center;
+            color: #667eea;
+            margin-bottom: 30px;
+        }
+
+        .titulo-login h1 {
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+
+        .titulo-login p {
+            color: #666;
+            font-size: 0.95rem;
+        }
+
+        .campo-formulario {
+            margin-bottom: 20px;
+        }
+
+        .campo-formulario label {
+            display: block;
+            color: #333;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        .campo-formulario input {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+
+        .campo-formulario input:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        .boton-ingresar {
+            width: 100%;
+            padding: 15px;
+            background: linear-gradient(135deg, #112ed1 0%, #24a5e0 100%);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+
+        .boton-ingresar:hover {
+            opacity: 0.9;
+        }
+
+        .mensaje-error {
+            background: #ffebee;
+            color: #c62828;
+            padding: 12px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            display: none;
+        }
+
+        .enlace-volver {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .enlace-volver a {
+            color: #667eea;
+            text-decoration: none;
+        }
+
+        .enlace-volver a:hover {
+            text-decoration: underline;
+        }
+
+       

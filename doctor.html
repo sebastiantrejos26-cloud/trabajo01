@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar Sesion - Doctor</title>
+    <link rel="stylesheet" href="style5.css">
+
+</head>
+<body>
+    <div class="contenedor-login">
+        <div class="titulo-login">
+            <h1>Acceso Doctor</h1>
+            <p>Ingrese sus credenciales para continuar</p>
+        </div>
+
+        <div class="mensaje-error" id="mensaje-error"></div>
+
+        <form>
+            <div class="campo-formulario">
+                <label for="usuario">Usuario</label>
+                <input type="text" id="usuario" placeholder="Ingrese su usuario" required>
+            </div>
+
+            <div class="campo-formulario">
+                <label for="contrasena">Contrasena</label>
+                <input type="password" id="contrasena" placeholder="Ingrese su contrasena" required>
+            </div>
+
+            <button type="button" class="boton-ingresar" onclick="iniciarSesion()">Iniciar Sesion</button>
+        </form>
+
+        <div class="enlace-volver">
+            <a href="index.html">Volver al inicio</a>
+        </div>
+    </div>
+<script src="logica3.js"></script>
+</body>
+</html>

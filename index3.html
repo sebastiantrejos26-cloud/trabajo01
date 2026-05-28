@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agendar Cita - Curamos Heridas</title>
+    <link rel="stylesheet" href="style3.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Agendar Cita Médica</h1>
+            <p>Complete los datos para agendar su cita de tratamiento</p>
+            <a href="index.html" class="back">Volver al inicio</a>
+        </div>
+
+        <div class="grid">
+
+            <div class="card">
+                <h2>📋 Información del Paciente</h2>
+                
+                <div id="paciente"></div>
+
+                <div class="form-group">
+                    <label for="tipo">Tipo de Consulta</label>
+                    <select id="tipo" required>
+                        <option value="">Seleccione...</option>
+                        <option value="Heridas Crónicas">Heridas Crónicas</option>
+                        <option value="Quemaduras">Quemaduras</option>
+                        <option value="Úlceras por Presión">Úlceras por Presión</option>
+                        <option value="Pie Diabético">Pie Diabético</option>
+                        <option value="Curación General">Curación General</option>
+                        <option value="Seguimiento">Seguimiento</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="fecha">Fecha de la Cita</label>
+                    <input type="date" id="fecha" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="hora">Hora de la Cita</label>
+                    <input type="time" id="hora" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="obs">Observaciones</label>
+                    <textarea id="obs" rows="3" placeholder="Descripción breve del motivo de consulta..."></textarea>
+                </div>
+
+                <button class="btn-agendar" onclick="agendarCita()">Agendar Cita</button>
+            </div>
+
+            <div class="card">
+                <h2>Información Importante</h2>
+                
+                <div class="alert info">
+                    <strong>Horarios de Atención:</strong><br>
+                    Lunes a Viernes: 8:00 AM - 7:00 PM<br>
+                    Sábados: 9:00 AM - 2:00 PM
+                </div>
+
+                <div class="alert warning">
+                    <strong>Recomendaciones:</strong><br>
+                    • No cancelar la cita, minutos antes<br>
+                    • Contar con tiempo adecuado<br>
+                    • Si tiene exámenes previos, mostrarlos<br>
+                    • Tener en cuenta el horario indicado
+                </div>
+
+                <h3 class="contacto">Contacto de Emergencias</h3>
+                <div class="item">
+                    <span>📞</span>
+                    <span><strong>Teléfono:</strong> <span id="tel">1234567890</span></span>
+                </div>
+                <div class="item">
+                    <span>📧</span>
+                    <span><strong>Email:</strong> <span id="mail">citas@curamosheridas.com</span></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="card full">
+            <h2>📅 Citas Agendadas</h2>
+            <div id="citas" class="grid-citas"></div>
+        </div>
+    </div>
+
+    <script src="citas.js"></script>
+</body>
+</html>

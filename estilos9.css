@@ -1,0 +1,538 @@
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f8f9fa;
+      color: #333;
+    }
+
+    .encabezado {
+      background: #1a237e;
+      color: white;
+      padding: 10px 0;
+      font-size: 13px;
+    }
+
+    .encabezado .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .encabezado1 {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .links {
+      display: flex;
+      gap: 10px;
+    }
+
+    .links a {
+      width: 28px;
+      height: 28px;
+      background: rgba(255,255,255,0.1);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-decoration: none;
+      transition: all 0.3s;
+    }
+
+    .links a:hover {
+      background: #26c6da;
+      transform: translateY(-2px);
+    }
+
+    .encabezado2 {
+      background: white;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .encabezado2 .container2 {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 15px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo img {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .logo h1 {
+      font-size: 22px;
+      color: #1e88e5;
+      font-weight: 600;
+    }
+
+    .menu {
+      display: flex;
+      gap: 35px;
+    }
+
+    .menu a {
+      text-decoration: none;
+      color: #333;
+      font-size: 15px;
+      font-weight: 500;
+      position: relative;
+      transition: color 0.3s;
+    }
+
+    .menu a:hover {
+      color: #1e88e5;
+    }
+
+    .menu a::after {
+      content: "";
+      position: absolute;
+      width: 0;
+      height: 2px;
+      bottom: -5px;
+      left: 50%;
+      background: #26c6da;
+      transform: translateX(-50%);
+      transition: width 0.3s;
+    }
+
+    .menu a:hover::after {
+      width: 100%;
+    }
+
+    .acciones {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .inicio {
+      color: #1e88e5;
+      text-decoration: none;
+      font-weight: 500;
+      padding: 8px 16px;
+      border-radius: 6px;
+      transition: all 0.3s;
+    }
+
+    .inicio:hover {
+      background: #e3f2fd;
+    }
+
+    .agencitas {
+      background: linear-gradient(135deg, #26c6da 0%, #00acc1 100%);
+      color: white;
+      border: none;
+      padding: 10px 24px;
+      border-radius: 25px;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: 600;
+      box-shadow: 0 4px 15px rgba(38, 198, 218, 0.3);
+      transition: all 0.3s;
+    }
+
+    .agencitas:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(38, 198, 218, 0.4);
+    }
+
+
+    .hero-nosotros {
+      background: linear-gradient(135deg, #1e88e5 0%, #1565c0 100%);
+      color: white;
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    .hero-nosotros h2 {
+      font-size: 48px;
+      margin-bottom: 20px;
+      font-weight: 700;
+    }
+
+    .hero-nosotros p {
+      font-size: 18px;
+      line-height: 1.6;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    .seccion-mision {
+      padding: 80px 20px;
+      background: white;
+    }
+
+    .container-nosotros {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .contenido-dos-columnas {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+      margin-bottom: 80px;
+    }
+
+    .contenido-dos-columnas h3 {
+      font-size: 36px;
+      color: #1e88e5;
+      margin-bottom: 25px;
+      font-weight: 700;
+    }
+
+    .contenido-dos-columnas p {
+      font-size: 17px;
+      line-height: 1.8;
+      color: #555;
+      margin-bottom: 20px;
+    }
+
+    .imagen-box {
+      background: linear-gradient(135deg, #26c6da 0%, #00acc1 100%);
+      border-radius: 20px;
+      height: 350px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 60px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+    }
+
+    .equipo-grid {
+      padding: 80px 20px;
+      background: #f8f9fa;
+    }
+
+    .equipo-grid h2 {
+      text-align: center;
+      font-size: 40px;
+      color: #1e88e5;
+      margin-bottom: 60px;
+      font-weight: 700;
+    }
+
+    .grid-miembros {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 40px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .miembro-card {
+      background: white;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+      text-align: center;
+      transition: all 0.3s;
+    }
+
+    .miembro-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+    }
+
+    .miembro-foto {
+      background: linear-gradient(135deg, #1e88e5 0%, #1565c0 100%);
+      height: 250px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 80px;
+      object-fit: cover;
+      overflow: hidden;
+    }
+
+    .miembro-foto img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .miembro-info {
+      padding: 25px;
+    }
+
+    .miembro-info h4 {
+      font-size: 20px;
+      color: #1e88e5;
+      margin-bottom: 8px;
+    }
+
+    .miembro-info p {
+      font-size: 14px;
+      color: #26c6da;
+      margin-bottom: 10px;
+      font-weight: 600;
+    }
+
+    .miembro-info span {
+      font-size: 15px;
+      color: #666;
+      line-height: 1.6;
+    }
+
+    .valores-seccion {
+      padding: 80px 20px;
+      background: white;
+    }
+
+    .valores-seccion h2 {
+      text-align: center;
+      font-size: 40px;
+      color: #1e88e5;
+      margin-bottom: 60px;
+      font-weight: 700;
+    }
+
+    .valores-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 40px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .valor-card {
+      background: linear-gradient(135deg, #f5f7fa 0%, #e3f2fd 100%);
+      padding: 40px 30px;
+      border-radius: 15px;
+      border: 2px solid #e3f2fd;
+      text-align: center;
+      transition: all 0.3s;
+    }
+
+    .valor-card:hover {
+      border-color: #1e88e5;
+      transform: translateY(-10px);
+      box-shadow: 0 15px 40px rgba(30, 136, 229, 0.15);
+    }
+
+    .valor-icono {
+      font-size: 48px;
+      margin-bottom: 20px;
+    }
+
+    .valor-card h3 {
+      font-size: 22px;
+      color: #1e88e5;
+      margin-bottom: 15px;
+      font-weight: 700;
+    }
+
+    .valor-card p {
+      color: #666;
+      font-size: 15px;
+      line-height: 1.8;
+    }
+
+    .piedepagina {
+      background: #1a237e;
+      color: white;
+      padding: 60px 20px 20px;
+    }
+
+    .pieconte {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 40px;
+      margin-bottom: 40px;
+    }
+
+    .piecolumna h3 {
+      color: #26c6da;
+      margin-bottom: 20px;
+      font-size: 18px;
+    }
+
+    .piecolumna ul {
+      list-style: none;
+    }
+
+    .piecolumna ul li {
+      margin-bottom: 12px;
+    }
+
+    .piecolumna ul li a {
+      color: #b0bec5;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    .piecolumna ul li a:hover {
+      color: #26c6da;
+    }
+
+    .pielogo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .pielogo img {
+      width: 50px;
+      border-radius: 50%;
+    }
+
+    .pielogo h2 {
+      font-size: 18px;
+    }
+
+
+    @media (max-width: 900px) {
+      .contenido-dos-columnas {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .hero-nosotros h2 {
+        font-size: 36px;
+      }
+
+      .equipo-grid h2 {
+        font-size: 32px;
+      }
+
+      .valores-seccion h2 {
+        font-size: 32px;
+      }
+
+      .pieconte {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 700px) {
+      .container2 {
+        display: flex;
+        flex-direction: column;
+        row-gap: 15px;
+      }
+
+      .menu {
+        display: none;
+      }
+
+      .acciones {
+        flex-direction: column;
+        width: 100%;
+      }
+
+      .hero-nosotros {
+        padding: 50px 20px;
+      }
+
+      .hero-nosotros h2 {
+        font-size: 28px;
+      }
+
+      .hero-nosotros p {
+        font-size: 16px;
+      }
+
+      .seccion-mision {
+        padding: 50px 20px;
+      }
+
+      .contenido-dos-columnas h3 {
+        font-size: 28px;
+      }
+
+      .contenido-dos-columnas p {
+        font-size: 15px;
+      }
+
+      .imagen-box {
+        height: 250px;
+        font-size: 50px;
+      }
+
+      .equipo-grid {
+        padding: 50px 20px;
+      }
+
+      .grid-miembros {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+
+      .valores-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+
+      .pieconte {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+
+      .encabezado {
+        font-size: 11px;
+      }
+
+      .encabezado .container {
+        flex-direction: column;
+        gap: 10px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero-nosotros h2 {
+        font-size: 24px;
+      }
+
+      .contenido-dos-columnas h3 {
+        font-size: 22px;
+      }
+
+      .seccion-mision {
+        padding: 40px 15px;
+      }
+
+      .equipo-grid {
+        padding: 40px 15px;
+      }
+
+      .valores-seccion {
+        padding: 40px 15px;
+      }
+
+      .miembro-foto {
+        font-size: 60px;
+      }
+    }
